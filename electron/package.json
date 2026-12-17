@@ -9,6 +9,6 @@
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "electron": "^44.7.2"
+    "electron": "^45.7.0"
   }
 }
